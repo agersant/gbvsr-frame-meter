@@ -7,8 +7,8 @@ if (Test-Path "$game_path") {
 	Remove-Item -Path "$game_path" -Recurse
 }
 
-xmake f -m "Game__Shipping__Win64" -y
-xmake -b "FrameMeterMod"
+xmake f -m "Game__Shipping__Win64" -y -vD
+xmake -b "FrameMeterMod" -vD
 
 New-Item -Type dir -Force "$game_path" | Out-Null
 Copy-Item -Path "Binaries\Game__Shipping__Win64\proxy\dwmapi.dll" -Destination "$game_path"

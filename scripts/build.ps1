@@ -1,5 +1,5 @@
-xmake f -m "Game__Test__Win64" -y
-xmake -b "FrameMeterMod"
+xmake f -m "Game__Test__Win64" -y -vD
+xmake -b "FrameMeterMod" -vD
 
 $game_path = "C:\Program Files (x86)\Steam\steamapps\common\Granblue Fantasy Versus Rising\RED\Binaries\Win64"
 $mod_path = "$game_path\Mods\FrameMeterMod"
